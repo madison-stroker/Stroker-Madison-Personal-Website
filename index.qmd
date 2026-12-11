@@ -1,5 +1,19 @@
 ---
 title: "Madison Stroker"
+toc: false
+image: media/headshot.jpeg
+about:
+  template: jolla
+  image-shape: round
+  image-width: 17em
+  links:
+  - text: LinkedIn
+    href: https://www.linkedin.com/in/madison-stroker-795158301/
+    target: _blank
+  - text: Email
+    href: mailto:madison.stroker@gmail.com
+  - text: Phone
+    href: tel:8722760650
 ---
 
 This is a Quarto website.
