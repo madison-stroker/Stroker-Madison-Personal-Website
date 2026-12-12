@@ -1,5 +1,34 @@
 ---
-title: "experience"
+title: "Work Experience"
 format: html
 ---
 
+## Undergraduate Internship
+
+Add a short introduction about your internship here. Describe the organization, your role, and some of the projects or responsibilities you worked on.
+
+<iframe src="Media/Stroker, Madison CSU Summer Extension Internship Poster.pdf"
+        width="100%"
+        height="900px"
+        style="border: none;">
+</iframe>
+
+---
+
+## CitSci.org – Communications and Development Assistant
+
+As a Communications and Development Assistant at CitSci.org, I contributed to science communication, blog writing, project outreach, and resources that support citizen science participation. Below are several examples of the blog posts I wrote during my time with CitSci.
+
+### Blog Posts 
+
+- [Empowering Communities with Citizen Science: Dani Lin Hunter Spotlight](https://blog.citsci.org/2026/02/12/dani-lin-hunter-spotlight/)
+
+- [Storytelling as Dialogue: CitSci Alumni Spotlight of Ellen Eisenbeis](https://blog.citsci.org/2026/03/31/storytelling-as-dialogue-citsci-alumni-spotlight-of-ellen-eisenbeis/)
+
+- [Global Curiosity: CitSci Alumni Spotlight of Danielle Backman](https://blog.citsci.org/2026/04/27/global-curiosity-citsci-alumni-spotlight-of-danielle-backman/)
+
+- [Dam Good Science: Restoring Wetlands with Beaver-Inspired Construction](https://blog.citsci.org/2025/07/24/dam-good-science-restoring-wetlands-with-beaver-inspired-construction/)
+
+- [Integrate your CitSci Project with Zooniverse](https://blog.citsci.org/2026/05/04/integrate-with-zooniverse/)
+
+- [Global Citizen Science](https://blog.citsci.org/2025/12/22/global-citizen-science/)
