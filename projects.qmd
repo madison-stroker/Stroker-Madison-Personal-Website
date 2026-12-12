@@ -16,11 +16,11 @@ As climate impacts grow in both intensity and frequency, the need for effective 
 
 ---
 
-## Facilitation Guide for the Summit Community Climate Action Plan
+## Facilitation Guide 
 
 Write a short description of this project here, including your contributions and the climate or sustainability topics you explored.
 
-<iframe src="Media/Madison-Stroker-Facilitation-Plan.pptx" width="100%" height="700px" style="border: none;"></iframe>
+<iframe src="Media/Madison-Stroker-Facilitation-Plan.pdf" width="100%" height="700px" style="border: none;"></iframe>
 
 ---
 

@@ -1,1 +1,228 @@
 /* css styles */
+
+
+/* ==========================================
+   MADISON STROKER - PERSONAL PORTFOLIO
+   MOUNTAIN & EARTH THEME
+   ========================================== */
+
+/* 1. COLOR PALETTE */
+:root {
+  --forest: #344E41;
+  --deep-forest: #263B32;
+  --sage: #A3B18A;
+  --light-sage: #DDE5D2;
+  --cream: #F7F5EF;
+  --warm-white: #FFFFFF;
+  --earth: #B08968;
+  --charcoal: #343A30;
+  --muted: #68746A;
+}
+
+/* 2. OVERALL WEBSITE */
+body {
+  background-color: var(--cream);
+  color: var(--charcoal);
+  font-family: "Arial", "Helvetica Neue", sans-serif;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+#quarto-content {
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+/* 3. WEBSITE NAVIGATION BAR ONLY */
+#quarto-header .navbar {
+  background-color: var(--forest) !important;
+  border-bottom: 3px solid var(--sage);
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+}
+
+#quarto-header .navbar .navbar-brand,
+#quarto-header .navbar .nav-link {
+  color: white !important;
+}
+
+#quarto-header .navbar .nav-link {
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+#quarto-header .navbar .nav-link:hover,
+#quarto-header .navbar .nav-link.active {
+  color: var(--sage) !important;
+}
+
+/* 4. HEADINGS */
+h1, h2, h3, h4 {
+  color: var(--forest);
+  font-weight: 650;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  font-size: 1.7rem;
+  margin-top: 2.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--light-sage);
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-top: 1.5rem;
+}
+
+/* 5. PARAGRAPHS AND TEXT */
+p {
+  color: var(--charcoal);
+  line-height: 1.8;
+}
+
+strong {
+  color: var(--forest);
+}
+
+/* 6. LINKS */
+a {
+  color: #527653;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+a:hover {
+  color: var(--deep-forest);
+  text-decoration: underline;
+}
+
+/* 7. LISTS */
+li {
+  margin-bottom: 0.45rem;
+}
+
+li::marker {
+  color: var(--sage);
+}
+
+/* 8. DIVIDERS */
+hr {
+  border: none;
+  border-top: 1px solid var(--light-sage);
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* 9. TABLES */
+table {
+  background-color: var(--warm-white);
+  border: 1px solid var(--light-sage);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+thead {
+  background-color: var(--forest);
+  color: white;
+}
+
+th, td {
+  padding: 0.8rem;
+  border-color: var(--light-sage);
+}
+
+/* 10. BLOCKQUOTES */
+blockquote {
+  background-color: #E9EDE4;
+  border-left: 4px solid var(--sage);
+  padding: 1rem 1.25rem;
+  border-radius: 0 8px 8px 0;
+  color: var(--muted);
+}
+
+/* 11. SEARCH BARS AND INPUTS */
+input,
+select,
+textarea,
+.search-input,
+.aa-Input {
+  background-color: white !important;
+  color: var(--charcoal) !important;
+  border: 1px solid var(--light-sage) !important;
+  border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--sage) !important;
+  outline: 2px solid var(--light-sage);
+}
+
+/* 12. BUTTONS */
+button,
+.btn {
+  background-color: white !important;
+  color: var(--forest) !important;
+  border: 1px solid var(--light-sage) !important;
+  border-radius: 6px;
+  padding: 0.55rem 1.1rem;
+  transition: background-color 0.2s ease;
+}
+
+button:hover,
+.btn:hover {
+  background-color: var(--light-sage) !important;
+  color: var(--deep-forest) !important;
+}
+
+/* 13. EMBEDDED PDFS */
+iframe {
+  border-radius: 8px;
+  background-color: white;
+}
+
+/* 14. IMAGES */
+img {
+  border-radius: 6px;
+}
+
+/* 15. FOOTER */
+.nav-footer {
+  background-color: var(--forest);
+  color: white;
+  border-top: 3px solid var(--sage);
+}
+
+.nav-footer a {
+  color: var(--light-sage);
+}
+
+/* 16. TEXT SELECTION */
+::selection {
+  background-color: var(--light-sage);
+  color: var(--deep-forest);
+}
+
+/* 17. MOBILE ADJUSTMENTS */
+@media (max-width: 768px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+
+  #quarto-content {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}
