@@ -1,14 +1,19 @@
 project:
   type: website
-  output-dir: docs 
+  output-dir: docs
 
 website:
-  title: "Stroker, Madison Personal Website"
+  title: "Madison Stroker"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: resume.qmd
+        text: Resume
+      - href: projects.qmd
+        text: Projects
+      - href: experience.qmd
+        text: Work Experience
 
 format:
   html:

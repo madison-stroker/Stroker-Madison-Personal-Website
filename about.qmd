@@ -1,9 +1,24 @@
 ---
-title: "About"
+title: "Madison Stroker"
+toc: false
+about:
+  template: solana
+  image: media/headshot.jpeg
+  image-shape: rounded
+  image-width: 17em
+  links:
+  - text: LinkedIn
+    href: https://www.linkedin.com/in/madison-stroker-795158301/
+    target: _blank
+  - text: Email
+    href: mailto:madison.stroker@gmail.com
+  - text: Phone
+    href: tel:8722760650
 ---
+Hi, I'm Madison! I'm an Ecosystem Science and Sustainability graduate from Colorado State University and currently pursuing my Professional Science Master's in Ecosystem Science and Sustainability, with a focus on Carbon Management and Climate Adaptation and Risk Management.
 
-About this site
+I'm passionate about connecting communities, researchers, and decision-makers to develop solutions that address climate change and promote environmental sustainability. My interests include climate adaptation, ecosystem resilience, community-based research, and science communication.
 
-```{r}
-1 + 1
-```
+Through my academic and professional experiences, including my work with citizen science and community sustainability initiatives, I hope to help mountain communities build resilience to climate-related challenges such as changing snowpack, drought, and wildfire.
+
+Outside of academics and work, I enjoy many outdoor hobbies including skiing, backpacking, and rock climbing.

@@ -1,10 +1,10 @@
 ---
 title: "Madison Stroker"
 toc: false
-image: media/headshot.jpeg
 about:
-  template: jolla
-  image-shape: round
+  template: trestles 
+  image: media/headshot.jpeg
+  image-shape: rounded
   image-width: 17em
   links:
   - text: LinkedIn
@@ -15,13 +15,7 @@ about:
   - text: Phone
     href: tel:8722760650
 ---
-
-This is a Quarto website.
-
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
-
-
-# Welcome!
+## About Me
 
 Hi, I'm Madison! I'm an Ecosystem Science and Sustainability graduate from Colorado State University and currently pursuing my Professional Science Master's in Ecosystem Science and Sustainability, with a focus on Carbon Management and Climate Adaptation and Risk Management.
 
@@ -30,4 +24,3 @@ I'm passionate about connecting communities, researchers, and decision-makers to
 Through my academic and professional experiences, including my work with citizen science and community sustainability initiatives, I hope to help mountain communities build resilience to climate-related challenges such as changing snowpack, drought, and wildfire.
 
 Outside of academics and work, I enjoy many outdoor hobbies including skiing, backpacking, and rock climbing.
-
