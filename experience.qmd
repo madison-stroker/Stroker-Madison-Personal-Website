@@ -7,7 +7,7 @@ format: html
 
 In this internship with CSU Extension and Friends of the Lower Blue River I monitored wetland sites throughout Summit County, Colorado, to identify areas suitable for ecological uplift through the implementation of beaver dam analogs (BDAs). I collected field data on stream gradient, flow, depth, and surrounding vegetation to assess wetland conditions and determine suitability for beaver habitation. Findings were shared with Colorado Parks and Wildlife to help identify sites for beaver reintroduction and habitat enhancement.  
 
-<iframe src="/Stroker-Madison-Personal-Website/Media/Stroker, Madison CSU Summer Extension Internship Poster.pdf"
+<iframe src="Media/Stroker, Madison CSU Summer Extension Internship Poster.pdf"
         width="100%"
         height="900px"
         style="border: none;">

@@ -12,7 +12,7 @@ title: "Projects"
 
 As climate impacts grow in both intensity and frequency, the need for effective adaptation strategies is becoming increasingly urgent. Citizen science, known as public participation in scientific research, has emerged as a promising approach to inform climate adaptation decision-making and policy. By utilizing digital tools and bottom-up engagement, citizen science initiatives create opportunities for community members to contribute local knowledge, lived experiences, and place-based observations of climate change. This inclusive approach strengthens the relevance of data while also building awareness, trust, and engagement in adaptation efforts. By developing community-driven solutions, citizen science can lead to more context-specific and socially accepted outcomes. However, despite the potential, challenges remain. Issues related to data credibility, uneven power dynamics, and failure to fully address community needs can limit the effectiveness of these initiatives. Additionally, disciplinary constraints and limited governance capacity may restrict the integration of citizen-generated data into formal decision-making processes. This review emphasizes that although citizen science can play a valuable role in strengthening local climate adaptation efforts, its full potential depends on addressing key structural and institutional challenges.
 
-<iframe src="/Stroker-Madison-Personal-Website/Media/Stroker, Madison Honors Thesis Spring 2026.pdf" width="100%" height="700px" style="border: none;"></iframe>
+<iframe src="Media/Stroker, Madison Honors Thesis Spring 2026.pdf" width="100%" height="700px" style="border: none;"></iframe>
 
 ---
 
@@ -20,7 +20,7 @@ As climate impacts grow in both intensity and frequency, the need for effective 
 
 This facilitation guide was developed to support the implementation of the Summit County Community Climate Action Plan by highlighting climate communication strategies and tools that can strengthen the plans existing goals. This guide focuses on increasing resident participation in local climate action initiatives and helping the community adapt to climate impacts on snowpack, forests, and tourism. Key community engagement strategies include effective outreach, fostering collaboration, and incorporating community-led decision-making. 
 
-<iframe src="/Stroker-Madison-Personal-Website/Media/Madison-Stroker-Facilitation-Plan.pdf" width="100%" height="700px" style="border: none;"></iframe>
+<iframe src="Media/Madison-Stroker-Facilitation-Plan.pdf" width="100%" height="700px" style="border: none;"></iframe>
 
 ---
 
@@ -28,4 +28,4 @@ This facilitation guide was developed to support the implementation of the Summi
 
 This project was focused on supporting and strengthening High Country Conservation Center’s (HC3) HOA Sustainability Champions program. HOA Sustainability Champions are essentially the go-to eco-friendly neighbors who follow sustainable practices and want to share those with the community. Supporting the initiative involved making information sheets, creating a timeline for the program, connecting with HOAs and and community members, and building a solid knowledge base of HC3’s sustainable programs. The purpose is to make a grassroots effort to get this program lined up for future success.
 
-<iframe src="/Stroker-Madison-Personal-Website/Media/HC3 Programs for HOAs with Spanish.pdf" width="100%" height="700px" style="border: none;"></iframe>
+<iframe src="Media/HC3 Programs for HOAs with Spanish.pdf" width="100%" height="700px" style="border: none;"></iframe>
