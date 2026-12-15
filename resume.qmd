@@ -5,7 +5,7 @@ format: html
 
 <div style="width: 95vw; margin-left: calc(50% - 47.5vw); padding: 0 15px;">
 
-<iframe src="Madison-Stroker-Resume.pdf"
+<iframe src="/Stroker-Madison-Personal-Website/Madison-Stroker-Resume.pdf"
         width="100%"
         height="1100px"
         style="border: none;">

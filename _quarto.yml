@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - "Media/**"
+    - "Madison-Stroker-Resume.pdf"
 
 website:
   title: "Madison Stroker"
